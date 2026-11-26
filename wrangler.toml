@@ -1,0 +1,8 @@
+name = "davidliyutong-github-io"
+compatibility_date = "2026-11-27"
+
+# Static site built by Jekyll into ./_site
+[assets]
+directory = "./_site"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
